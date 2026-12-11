@@ -1,0 +1,148 @@
+Technology,HaveCount,WantCount,Category,HaveRank,WantRank
+Ada,107,102,Language,45,47
+Apex,176,128,Language,40,44
+Assembly,685,594,Language,24,22
+Bash/Shell (all shells),7244,5582,Language,6,9
+C,2777,1833,Language,13,15
+C#,6340,5590,Language,7,8
+C++,3081,2341,Language,12,13
+Clojure,245,447,Language,36,29
+Cobol,122,117,Language,44,45
+Crystal,83,156,Language,47,42
+Dart,1390,1506,Language,17,16
+Delphi,349,159,Language,31,41
+Elixir,673,1333,Language,25,18
+Erlang,251,455,Language,35,28
+F#,194,531,Language,38,25
+Fortran,141,89,Language,43,48
+GDScript,387,494,Language,30,27
+Go,3305,5661,Language,11,6
+Groovy,756,344,Language,21,32
+HTML/CSS,12410,10016,Language,3,4
+Haskell,300,516,Language,33,26
+Java,5982,4048,Language,8,10
+JavaScript,14943,11541,Language,1,1
+Julia,143,254,Language,42,36
+Kotlin,1958,2738,Language,15,12
+Lisp,237,331,Language,37,33
+Lua,1160,1069,Language,18,21
+MATLAB,592,204,Language,26,40
+MicroPython,285,376,Language,34,31
+Nim,54,146,Language,48,43
+OCaml,105,321,Language,46,34
+Objective-C,390,218,Language,29,39
+PHP,4644,2794,Language,9,11
+Perl,463,244,Language,28,37
+PowerShell,3438,2074,Language,10,14
+Prolog,151,109,Language,41,46
+Python,9590,8919,Language,5,5
+R,711,591,Language,22,23
+Ruby,1500,1294,Language,16,19
+Rust,2284,5597,Language,14,7
+SQL,12602,10944,Language,2,2
+Scala,507,569,Language,27,24
+Solidity,302,419,Language,32,30
+Swift,898,1382,Language,20,17
+TypeScript,10709,10437,Language,4,3
+VBA,710,225,Language,23,38
+Visual Basic (.Net),957,319,Language,19,35
+Zephyr,39,63,Language,49,49
+Zig,187,1136,Language,39,20
+BigQuery,1177,1296,Database,13,12
+Cassandra,544,1083,Database,20,16
+Clickhouse,399,636,Database,23,20
+Cloud Firestore,1467,1155,Database,11,14
+Cockroachdb,247,567,Database,28,22
+Cosmos DB,1070,1172,Database,15,13
+Couch DB,263,308,Database,27,25
+Couchbase,166,185,Database,30,29
+Databricks SQL,402,526,Database,22,24
+Datomic,57,147,Database,34,32
+DuckDB,305,684,Database,26,19
+Dynamodb,2268,2154,Database,9,9
+Elasticsearch,3491,3665,Database,8,7
+EventStoreDB,70,200,Database,32,28
+Firebase Realtime Database,1429,1303,Database,12,11
+Firebird,206,174,Database,29,30
+H2,884,573,Database,16,21
+IBM DB2,326,165,Database,25,31
+InfluxDB,597,560,Database,19,23
+MariaDB,3994,3078,Database,7,8
+Microsoft Access,802,242,Database,17,27
+Microsoft SQL Server,5870,4345,Database,5,6
+MongoDB,5930,5618,Database,4,5
+MySQL,8556,6204,Database,2,4
+Neo4J,445,780,Database,21,18
+Oracle,1907,1113,Database,10,15
+PostgreSQL,11514,12193,Database,1,1
+Presto,124,140,Database,31,33
+RavenDB,68,99,Database,33,35
+Redis,5814,6384,Database,6,2
+SQLite,7021,6295,Database,3,3
+Snowflake,620,843,Database,18,17
+Solr,388,292,Database,24,26
+Supabase,1122,1623,Database,14,10
+TiDB,43,111,Database,35,34
+Alibaba Cloud,206,237,Platform,26,25
+Amazon Web Services (AWS),10871,10516,Platform,1,1
+Cloudflare,3874,4219,Platform,4,4
+Colocation,140,176,Platform,27,27
+Databricks,388,546,Platform,21,18
+Digital Ocean,3170,2908,Platform,5,5
+Firebase,3025,2720,Platform,6,7
+Fly.io,759,1018,Platform,16,11
+Google Cloud,5537,5431,Platform,3,3
+Heroku,2002,1012,Platform,8,12
+Hetzner,1392,1577,Platform,10,8
+IBM Cloud Or Watson,226,247,Platform,24,24
+"Linode, now Akamai",816,821,Platform,14,14
+Managed Hosting,817,709,Platform,13,15
+Microsoft Azure,6681,6380,Platform,2,2
+Netlify,1662,1267,Platform,9,10
+OVH,779,631,Platform,15,16
+OpenShift,574,585,Platform,18,17
+OpenStack,308,417,Platform,23,21
+Oracle Cloud Infrastructure (OCI),571,540,Platform,19,19
+PythonAnywhere,346,350,Platform,22,23
+Render,633,529,Platform,17,20
+Scaleway,216,195,Platform,25,26
+Supabase,1009,1368,Platform,12,9
+VMware,1341,868,Platform,11,13
+Vercel,2875,2776,Platform,7,6
+Vultr,437,367,Platform,20,22
+ASP.NET,3094,1847,Web framework,9,15
+ASP.NET CORE,4319,4166,Web framework,6,4
+Angular,4038,3309,Web framework,7,6
+AngularJS,1648,794,Web framework,16,25
+Astro,742,1147,Web framework,24,21
+Blazor,1256,1665,Web framework,20,18
+CodeIgniter,416,183,Web framework,31,34
+Deno,476,1040,Web framework,27,23
+Django,2752,2541,Web framework,12,11
+Drupal,468,208,Web framework,29,33
+Elm,133,248,Web framework,36,32
+Express,4408,3216,Web framework,4,7
+FastAPI,2487,2823,Web framework,14,8
+Fastify,622,683,Web framework,25,28
+Flask,2817,2053,Web framework,11,14
+Gatsby,455,255,Web framework,30,31
+Htmx,815,2103,Web framework,22,13
+Laravel,2016,1735,Web framework,15,17
+NestJS,1569,1764,Web framework,17,16
+Next.js,4399,4458,Web framework,5,3
+Node.js,9230,8096,Web framework,1,2
+Nuxt.js,910,1145,Web framework,21,22
+Phoenix,567,907,Web framework,26,24
+Play Framework,175,136,Web framework,35,35
+React,8999,8223,Web framework,2,1
+Remix,407,727,Web framework,32,27
+Ruby on Rails,1275,1250,Web framework,19,20
+Solid.js,273,787,Web framework,33,26
+Spring Boot,2916,2674,Web framework,10,9
+Strapi,469,404,Web framework,28,30
+Svelte,1478,2559,Web framework,18,10
+Symfony,781,636,Web framework,23,29
+Vue.js,3642,3903,Web framework,8,5
+WordPress,2696,1345,Web framework,13,19
+Yii 2,245,123,Web framework,34,36
+jQuery,4810,2264,Web framework,3,12
